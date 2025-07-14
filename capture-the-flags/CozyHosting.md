@@ -112,3 +112,17 @@ The domain `cozyhosting.htb` is identified and added to hosts.
 
 ## Port 80 enumeration
 A website offering hosting services is found.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f14a2956-64b4-45b0-bd56-1586c7b6b1eb" alt="Screenshot" width="400" />
+</p>
+
+There is a simple login page at http://cozyhosting.htb/login designed by BootstrapMade.
+
+Gobuster was used to enumerate pages. An /admin page giving a 401 Unauthorised response was identified.
+
+```bash
+┌──(emdeh㉿kali)-[~/Documents/htb-machines/cozyhosting]
+└─$ gobuster dir -u http://cozyhosting.htb -w /usr/share/wordlists/SecLists/Discovery/Web-Content/directory-list-lowercase-2.3-medium.txt  -t 100 -o gobuster-scan.txt
+```
+
